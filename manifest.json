@@ -1,0 +1,25 @@
+{
+  "short_name": "Stock v18.5",
+  "name": "Stock Pro v18.5 (Urgent Note)",
+  "description": "ระบบจัดการสต็อกพร้อมกระดานโน้ตแจ้งเตือนของขาดอัตโนมัติ",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2649/2649223.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2649/2649223.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#f8fafc",
+  "orientation": "portrait",
+  "scope": "./"
+}
